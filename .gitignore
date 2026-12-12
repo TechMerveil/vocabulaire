@@ -1,0 +1,6 @@
+.DS_Store
+seances/
+sauvegardes/
+*.tmp
+CLAUDE.md
+.claude/

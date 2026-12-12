@@ -1,0 +1,213 @@
+VOCABULAIRE
+===========
+
+Apprendre et pratiquer le vocabulaire d'une langue : listes de mots par thème,
+exercices variés et révision espacée (les mots sus reviennent de plus en plus tard).
+
+
+LANCER L'OUTIL
+--------------
+
+Sur Mac : double-cliquez sur « Lancer Vocabulaire.command ».
+  Google Chrome s'ouvre sur l'outil. Laissez la petite fenêtre Terminal ouverte ;
+  fermez-la pour arrêter.
+  Première fois seulement : si macOS bloque le fichier, faites clic droit > Ouvrir.
+
+Sur Windows : double-cliquez sur « Lancer Vocabulaire.bat ».
+
+Sans lanceur : ouvrez simplement « vocabulaire.html » dans Google Chrome.
+
+
+APPRENDRE À COMPRENDRE LES QUESTIONS
+------------------------------------
+
+1. « 📚 Listes prêtes » → « Les 50 questions d'entretien les plus fréquentes ».
+2. Exercice « 👂 Comprendre à l'oral » : écoutez d'abord, lisez ensuite.
+   Repérez 2 mots : le mot interrogatif (why, how…) et le verbe.
+3. Leçons « Comprendre une question » et « L'anglais parlé (gonna, wanna…) ».
+
+
+LES 5000 MOTS LES PLUS COURANTS DE L'ANGLAIS
+--------------------------------------------
+
+1. « 📚 Listes prêtes » → « Créer la liste (5000 mots) ».
+2. Faites le « ⚡ Tri rapide » : pour chaque mot, « Je connais » (→), « ? Pas sûr » (↓, petit test tout de suite)
+   ou « À apprendre » (←). Chaque mot a un statut visible et filtrable : ⬜ À trier, 🟠 À apprendre,
+   🔵 Connu à vérifier, 🟣 En cours, 🟢 Maîtrisé. Un mot « connu » est testé plus tard (30 par jour
+   au maximum) : réussi, il passe en 🟢 ; raté, il revient en 🟠. Les nouveaux mots viennent des 🟠.
+   Erreur de clic ? « ← Mot précédent » (ou la touche ⌫) revient au mot et annule le choix.
+   « ≈ Je confonds » (touche C) : vous connaissez le mot mais le mélangez avec un autre
+   (lend / borrow…). Écrivez ce mot, ou laissez l'IA proposer les confusions classiques.
+   Exercice « ≈ Mots confondus » pour les travailler : choisir le bon mot, par le sens ou
+   dans une phrase. Une paire est résolue après 3 bonnes réponses d'affilée. Les mots
+   confondus servent aussi de pièges dans le QCM, et l'outil propose de marquer une
+   confusion quand vous répondez avec un autre mot de la liste.
+3. Chaque jour : exercice au choix, « À réviser d'abord, puis nouveaux ».
+   L'outil respecte votre objectif (« Nouveaux mots par jour », 20 par défaut)
+   Les traductions françaises et le type de chaque mot (verbe, nom…) sont déjà
+   intégrés : tri dans les deux sens, cartes, QCM, écriture et écoute marchent
+   sans clé API et sans limite. L'IA ne sert que pour les exercices d'IA
+   (Phrase, Traduire, Formes…).
+4. Suivez votre avancée dans « Progression par tranche de fréquence ».
+
+Si le message « Trop de demandes » apparaît (exercices d'IA, services gratuits) :
+l'outil réessaie tout seul ; sinon attendez une minute ou choisissez moins de mots.
+
+Liste construite à partir de wordfreq (données sous licence CC BY-SA 4.0).
+
+
+MES MOTS (colonne de gauche)
+----------------------------
+
+- Plusieurs listes (une par thème) : boutons ＋ (nouvelle), ✎ (renommer), 🗑 (supprimer).
+- Ajouter des mots :
+  ＋ Ajouter un mot   : à la main ; ✨ « Compléter avec l'IA » trouve la traduction et un exemple.
+  📋 Liste de mots   : collez plusieurs mots (un par ligne ou séparés par des virgules),
+                        l'IA ajoute traductions, exemples, type et niveau.
+  ✨ Générer          : l'IA propose des mots sur un thème et un niveau (A1 à C1).
+  📄 Depuis un texte  : collez une offre d'emploi, un article… l'IA en extrait les mots utiles.
+                        Ou collez des lignes « mot ; traduction » (sans IA).
+- Chaque mot a un type (verbe, nom, adjectif, adverbe, expression) et un niveau (A1 à C2).
+  Filtrez la liste avec les puces « Verbes », « Noms »… et le choix du niveau.
+  Dans « S'entraîner », choisissez « Type de mots » et « Niveau des mots »
+  pour réviser par exemple seulement les verbes.
+- Les points ●●●○○ montrent votre niveau sur chaque mot.
+
+
+IMPORTER UNE LISTE (préparée par n'importe quelle IA)
+-----------------------------------------------------
+
+« 📥 Importer une liste » :
+1. Indiquez le thème, le nombre de mots, le niveau, le type, puis
+   « 📋 Copier la consigne ». Collez-la dans ChatGPT, Gemini, Claude…
+2. Copiez la réponse de l'IA, collez-la dans l'outil (ou choisissez un fichier),
+   « Analyser la liste », vérifiez, « Ajouter ».
+
+Format recommandé (fichier .csv ou texte, voir « modele-vocabulaire.csv ») :
+
+  # liste: Verbes du travail
+  # langues: en-US > fr-FR
+  mot;traduction;exemple;exemple_traduction;type;niveau;theme
+  to negotiate;négocier;We negotiated a better price.;Nous avons négocié un meilleur prix.;verbe;B1;Achats
+
+- une ligne par mot, champs séparés par des points-virgules ;
+- les lignes « # » et toutes les colonnes sauf « mot » sont facultatives
+  (les traductions manquantes sont ajoutées par l'IA quand vous étudiez) ;
+- type : verbe, nom, adjectif, adverbe, expression ; niveau : A1 à C2.
+Aussi acceptés : tableaux copiés depuis une IA, CSV, TSV (tableur), JSON,
+un simple mot par ligne, et les sauvegardes exportées par l'outil.
+
+
+THÈMES (catégories) et PHRASES D'ENTRETIEN
+------------------------------------------
+
+« ＋ Thème » dans « Mes mots » : donnez un nom (ex. « Entretien chez Total »)
+et, si vous voulez, un document de référence (votre CV, l'offre d'emploi…).
+- « ✨ Extraire les mots du document » : l'IA range les mots utiles dans le thème.
+- Les panneaux d'ajout ont « Ranger dans le thème ».
+- Dans « S'entraîner », l'option « Thème » limite les exercices à ce thème ;
+  « Traduire » et « Phrase » créent des phrases dans cette situation.
+- 🎤 Phrases du thème : l'IA crée des phrases tirées du document — les questions
+  probables du recruteur (à comprendre) et VOS réponses d'après votre CV (à dire
+  en anglais).
+
+
+S'ENTRAÎNER (colonne de droite)
+-------------------------------
+
+🃏 Cartes     retourner la carte, puis « Pas su / Difficile / Su »
+✅ QCM        choisir la bonne traduction parmi 4
+⌨️ Écrire     taper la traduction (accents et petites fautes tolérés)
+🎙 Prononcer  dire le mot à voix haute (micro, Chrome)
+✍️ Phrase     utiliser le mot dans une phrase, l'IA corrige
+🔁 Traduire   l'IA donne une phrase en français, vous la traduisez (clavier ou micro),
+             puis l'IA corrige et propose une version plus naturelle
+🔤 Formes     conjugaison (went, gone…), pluriels, comparatifs
+🧩 Associations  le bon mot : make ou do a decision ? interested in ou on ?
+🌳 Famille et sens  synonymes, contraires, mots de la même famille
+👂 Comprendre à l'oral  écoutez sans lire : le sens, ce qu'on vous demande (why, how…)
+             ou une dictée ; vitesse au choix et « 🐢 Plus lentement »
+🔀 Mélange    un peu de tout
+
+🔎 Fiche complète : sur chaque mot, ses formes, constructions, associations,
+synonymes, famille, pièges pour un francophone, et vos résultats.
+
+🎓 Leçons de grammaire : 13 règles (3e personne, prétérit irrégulier, prépositions,
+articles, to ou -ing, faux amis…). Quand une erreur revient, la leçon est proposée :
+la règle et le piège pour un francophone, l'explication de VOS erreurs par l'IA,
+puis 8 exercices sur cette règle uniquement. Une leçon réussie passe « acquise »,
+et revient si l'erreur réapparaît.
+
+📈 Ma progression (bouton en haut) : série de jours, graphique des 30 derniers jours,
+état de vos mots, évolution de vos erreurs, leçons suivies, mots les plus ratés.
+Chaque réponse est enregistrée (et sauvegardée).
+
+📝 Mes notes : toutes vos questions à l'IA sont gardées avec leur réponse, sur le mot
+concerné (ou sur la leçon). Ajoutez aussi votre propre note sur un mot (✎ Modifier, ou
+la fiche 🔎) : elle s'affiche sous la réponse pendant les révisions. Le bouton 📝 en haut
+regroupe tout (recherche, par mot ou par leçon). Les notes sont dans les sauvegardes.
+
+💬 Poser une question : après une correction (Traduire, Phrase), dans les leçons, dans
+la fiche 🔎 d'un mot et pendant le Tri rapide (ex. « j'avais pensé à borrow, c'est
+pareil ? »), demandez à l'IA « pourquoi ? », « peut-on dire… ? ». Elle connaît
+l'exercice, votre réponse et la correction, et vous pouvez enchaîner les questions.
+
+🧭 Le coach (en haut de « S'entraîner ») vous propose quoi faire maintenant :
+révisions du jour, vos points faibles (ex. prétérit irrégulier), nouveaux mots,
+verbes à conjuguer, phrases… Un bouton lance directement la bonne séance.
+L'outil retient vos erreurs par catégorie (conjugaison, prépositions, ordre des mots…)
+
+⏱ Chrono : dans les options, « Chrono par question » (rapide, normal, détendu).
+Quand le temps est écoulé, votre réponse commencée est envoyée ; sinon la question
+compte comme non sue. « 📈 Ma progression » montre votre rapidité par exercice.
+Le tri marche dans les deux sens (option « Sens ») : en français → anglais, cherchez
+le mot anglais puis « Voir le mot anglais ».
+
+Les mots ratés reviennent en fin de séance, puis dans 10 minutes ;
+les mots sus reviennent dans 1, 2, 4, 8, 16… jours.
+
+
+GARDER SA PROGRESSION (sauvegarde automatique)
+----------------------------------------------
+
+Ouvrez toujours l'outil avec « Lancer Vocabulaire » : une sauvegarde complète
+(listes, progression, erreurs, réglages — pas les clés API) est enregistrée
+automatiquement dans le dossier « sauvegardes », à côté de l'application.
+Un fichier par jour et par appareil ; les 30 plus récents sont gardés.
+Réglages → Sauvegarde : « Dernière : il y a 2 min », liste des sauvegardes,
+restauration (« Remplacer tout » ou « Ajouter les listes »), export manuel.
+
+Changer d'ordinateur (Mac → Windows, ou l'inverse) :
+1. Copiez le dossier Vocabulaire entier (avec « sauvegardes ») sur l'autre
+   ordinateur : clé USB, OneDrive, Google Drive…
+2. Lancez « Lancer Vocabulaire » (.command sur Mac, .bat sur Windows).
+3. L'outil propose « Une sauvegarde a été trouvée — Restaurer ma progression ».
+Sur Windows, installez d'abord Python (gratuit, python.org — cochez
+« Add Python to PATH »). Sans Python, l'outil marche mais sans sauvegarde
+automatique : restaurez alors avec Réglages → « Restaurer depuis un fichier ».
+
+À éviter : effacer les données de navigation de Chrome, la navigation privée,
+ouvrir vocabulaire.html directement (ce n'est pas la même « adresse »).
+
+
+RÉGLAGES (icône en haut à droite)
+---------------------------------
+
+- Langues de la liste (j'apprends / ma langue).
+- Moteur d'IA : Gemini ou Groq (gratuits) ou Claude. L'IA n'est nécessaire que pour
+  compléter, générer, extraire et corriger les phrases.
+- Voix de lecture, vitesse, taille du texte.
+- Sauvegarde : exportez vos listes (fichier .json) pour les garder ou les copier
+  sur un autre appareil, puis importez-les.
+
+
+SUR TÉLÉPHONE
+-------------
+
+Ouvrez la version en ligne dans Chrome (Android) ou Safari (iPhone), puis
+« Ajouter à l'écran d'accueil ». Vos mots restent dans le navigateur du téléphone :
+pour passer d'un appareil à l'autre, Réglages > ⬇ Exporter une sauvegarde, puis
+⬆ Restaurer depuis un fichier sur l'autre appareil.
+
+Il faut Internet pour les exercices avec l'IA et, souvent, pour le micro. Les clés API
+restent dans votre navigateur et ne sont jamais copiées avec la sauvegarde.
