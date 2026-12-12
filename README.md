@@ -19,7 +19,10 @@ Un entraîneur de vocabulaire gratuit, en français, pour apprendre et retenir l
 
 ## Sur téléphone
 
-Ouvrez l'app dans Chrome (Android) ou Safari (iPhone), puis « Ajouter à l'écran d'accueil ».
+- **Android** : téléchargez **[Vocabulaire.apk](https://github.com/TechMerveil/vocabulaire/releases/latest/download/Vocabulaire.apk)**, ouvrez-le et autorisez l'installation depuis cette source (l'app fonctionne hors ligne, sauf l'IA). Ou ouvrez simplement le site dans Chrome, puis « Ajouter à l'écran d'accueil ».
+- **iPhone** : ouvrez le site dans Safari, puis Partager → « Sur l'écran d'accueil ».
+
+Pour passer d'un appareil à l'autre : Réglages → Exporter une sauvegarde, puis Restaurer sur l'autre appareil.
 
 ## Sur votre ordinateur, avec sauvegarde automatique
 
